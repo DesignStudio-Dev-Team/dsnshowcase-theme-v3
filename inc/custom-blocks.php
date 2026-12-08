@@ -82,6 +82,9 @@ function render_custom_blocks($blocks, $display_type = 'stack') {
         if($block_type === 'Left Right Block') {
             include locate_template('/inc/customblocks/left-right-block.php');
         }
+        if($block_type === 'Custom Block') {
+            include locate_template('/inc/customblocks/custom-block.php');
+        }
     }
   echo '</div>'; ?>
 <style>
